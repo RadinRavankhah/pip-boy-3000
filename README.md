@@ -89,6 +89,10 @@ Checked in headless Chrome with real pointer and keyboard input:
 - Zero console errors, uncaught exceptions or failed network requests.
 - Interaction coverage: tab/sub-tab switching, row selection, equip/use/sort/component view, quest tracking and map jump, marker cards, waypoint toggle, map drag and keyboard zoom, TUNE IN/STOP, live `AudioContext` + non-zero analyser waveform, mute, hardware TUNE knob, keyboard shortcuts, help open/close/focus, two-step reset, power cycle + boot replay, persistence after reload, mobile tap playback, reduced-motion boot, and no horizontal overflow at any tested width.
 
+## Future plans
+
+[PLANS.md](PLANS.md) catalogs potential upgrades (theming, hardware adapters, data profiles, offline install, accessibility) and real-world uses of this interface style outside its demo skin: DIY handhelds, vehicle dashboards with physical knobs and buttons, bench instruments, building panels, field loggers and more.
+
 ## Credits
 
 - Fonts: [Share Tech Mono](https://fonts.google.com/specimen/Share+Tech+Mono) and [VT323](https://fonts.google.com/specimen/VT323), served by Google Fonts under the SIL Open Font License.
